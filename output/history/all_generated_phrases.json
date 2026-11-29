@@ -32514,7 +32514,28 @@
       "transliteration": "Chabunhi yaegi-hago, apeuro gayo",
       "category": "Forgiveness",
       "generated_at": "2026-11-29T11:43:07.524337"
+    },
+    {
+      "english": "That cat is so cute.",
+      "korean": "저 고양이 진짜 귀엽다.",
+      "transliteration": "Jeo goyang-i jinjja gwieopda.",
+      "category": "Animals",
+      "generated_at": "2026-11-29T18:30:07.386075"
+    },
+    {
+      "english": "My dog follows me everywhere.",
+      "korean": "내 개는 어디든 따라온다.",
+      "transliteration": "Nae gaeneun eodideun ttalaonda.",
+      "category": "Animals",
+      "generated_at": "2026-11-29T18:30:07.386089"
+    },
+    {
+      "english": "Look, that bird is singing!",
+      "korean": "봐, 저 새가 노래해!",
+      "transliteration": "Bwa, jeo saega noraehae!",
+      "category": "Animals",
+      "generated_at": "2026-11-29T18:30:07.386090"
     }
   ],
-  "last_updated": "2026-11-29T11:43:07.524339"
+  "last_updated": "2026-11-29T18:30:07.386092"
 }
