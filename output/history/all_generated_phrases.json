@@ -32472,7 +32472,28 @@
       "transliteration": "Gidaryeo jwoseo, gomawoyo",
       "category": "Kindness",
       "generated_at": "2026-11-28T17:56:53.906691"
+    },
+    {
+      "english": "I’m going to watch the match tonight.",
+      "korean": "오늘 저녁에 경기 보러 갈 거예요.",
+      "transliteration": "Oneul jeonyeokke gyeonggi boreo gal geoyeyo",
+      "category": "Sports",
+      "generated_at": "2026-11-29T02:56:42.166198"
+    },
+    {
+      "english": "Are you playing soccer right now?",
+      "korean": "지금 축구하고 있어요?",
+      "transliteration": "Jigeum chukguhago isseoyo",
+      "category": "Sports",
+      "generated_at": "2026-11-29T02:56:42.166214"
+    },
+    {
+      "english": "I need water after practice.",
+      "korean": "연습 끝나면 물이 필요해요.",
+      "transliteration": "Yeonseup kkeutnamyeon muri piryohayeoyo",
+      "category": "Sports",
+      "generated_at": "2026-11-29T02:56:42.166216"
     }
   ],
-  "last_updated": "2026-11-28T17:56:53.906692"
+  "last_updated": "2026-11-29T02:56:42.166218"
 }
