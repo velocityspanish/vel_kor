@@ -32556,7 +32556,28 @@
       "transliteration": "Neul onyeon hae jwo so go mawo.",
       "category": "Relationships",
       "generated_at": "2026-11-30T03:15:59.003072"
+    },
+    {
+      "english": "I love this song, it’s catchy.",
+      "korean": "이 노래 좋아요, 너무 중독돼요.",
+      "transliteration": "I norae joayo, neomu jungdokdwaeyo",
+      "category": "Music",
+      "generated_at": "2026-11-30T13:14:42.734710"
+    },
+    {
+      "english": "Turn it down, please.",
+      "korean": "좀 줄여 주세요, 제발.",
+      "transliteration": "Jom julyeo juseyo, jebal",
+      "category": "Music",
+      "generated_at": "2026-11-30T13:14:42.734723"
+    },
+    {
+      "english": "Can you play it again?",
+      "korean": "다시 틀어 줄 수 있어요?",
+      "transliteration": "Dasi teulleo jul su isseoyo",
+      "category": "Music",
+      "generated_at": "2026-11-30T13:14:42.734724"
     }
   ],
-  "last_updated": "2026-11-30T03:15:59.003075"
+  "last_updated": "2026-11-30T13:14:42.734726"
 }
