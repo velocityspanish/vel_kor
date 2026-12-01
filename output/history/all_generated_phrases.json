@@ -32598,7 +32598,28 @@
       "transliteration": "Yeogi eonje gamyeon jeil joayo",
       "category": "Culture",
       "generated_at": "2026-11-30T23:06:50.525663"
+    },
+    {
+      "english": "Where is the train station?",
+      "korean": "기차역이 어디예요?",
+      "transliteration": "Gichayeogi eodiyeyo?",
+      "category": "Travel",
+      "generated_at": "2026-12-01T10:33:26.466613"
+    },
+    {
+      "english": "I would like a coffee, please.",
+      "korean": "커피 한 잔 주세요.",
+      "transliteration": "Keopi han jan juseyo.",
+      "category": "Travel",
+      "generated_at": "2026-12-01T10:33:26.466630"
+    },
+    {
+      "english": "Please help me.",
+      "korean": "도와주세요.",
+      "transliteration": "Dowajuseyo.",
+      "category": "Travel",
+      "generated_at": "2026-12-01T10:33:26.466631"
     }
   ],
-  "last_updated": "2026-11-30T23:06:50.525665"
+  "last_updated": "2026-12-01T10:33:26.466633"
 }
