@@ -32619,7 +32619,28 @@
       "transliteration": "Dowajuseyo.",
       "category": "Travel",
       "generated_at": "2026-12-01T10:33:26.466631"
+    },
+    {
+      "english": "I'm feeling a little nervous right now,",
+      "korean": "지금 조금 긴장돼요.",
+      "transliteration": "Jigeum jogeum ginjangdwaeyo",
+      "category": "Feelings",
+      "generated_at": "2026-12-01T20:44:16.763683"
+    },
+    {
+      "english": "I feel calm and relaxed, today.",
+      "korean": "오늘은 마음이 편안해요.",
+      "transliteration": "Oneul-eun maeumi pyeonanh-ayo",
+      "category": "Feelings",
+      "generated_at": "2026-12-01T20:44:16.763697"
+    },
+    {
+      "english": "I'm really happy to see you,",
+      "korean": "만나서 정말 반가워요.",
+      "transliteration": "Mannaseo jeongmal bangawoyo",
+      "category": "Feelings",
+      "generated_at": "2026-12-01T20:44:16.763699"
     }
   ],
-  "last_updated": "2026-12-01T10:33:26.466633"
+  "last_updated": "2026-12-01T20:44:16.763701"
 }
