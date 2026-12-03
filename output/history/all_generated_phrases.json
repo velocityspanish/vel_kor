@@ -32682,7 +32682,28 @@
       "transliteration": "Haebomyeonseo gajang jal baewoyo",
       "category": "Wisdom",
       "generated_at": "2026-12-02T17:22:08.977702"
+    },
+    {
+      "english": "I need six more, please.",
+      "korean": "여섯 개 더 주세요.",
+      "transliteration": "Yeoseot gae deo juseyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T01:54:00.930243"
+    },
+    {
+      "english": "Can you count to seven with me?",
+      "korean": "일곱까지 같이 세어 줄래요?",
+      "transliteration": "Ilgopkkaji gachi seeo jullae-yo",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T01:54:00.930256"
+    },
+    {
+      "english": "I have eight photos on my phone.",
+      "korean": "폰에 사진 여덟 장 있어요.",
+      "transliteration": "Pone sajin yeodeol jang isseoyo",
+      "category": "Numbers",
+      "generated_at": "2026-12-03T01:54:00.930257"
     }
   ],
-  "last_updated": "2026-12-02T17:22:08.977704"
+  "last_updated": "2026-12-03T01:54:00.930259"
 }
