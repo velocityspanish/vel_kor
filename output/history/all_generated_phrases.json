@@ -32787,7 +32787,28 @@
       "transliteration": "Mureupeul takjare budipheosseoyo.",
       "category": "Body Parts",
       "generated_at": "2026-12-04T10:59:51.103401"
+    },
+    {
+      "english": "Go straight, then turn left at the corner.",
+      "korean": "직진한 다음, 모퉁이에서 왼쪽으로 돌아가세요.",
+      "transliteration": "Jigjinhan da eum, moppung-ie se oenjjog-eulo doraga seyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-04T18:41:33.905978"
+    },
+    {
+      "english": "Turn right at the next traffic light.",
+      "korean": "다음 신호등에서 오른쪽으로 돌아가세요.",
+      "transliteration": "Dae eum sinho deung-eseo oenjjog-eulo doraga seyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-04T18:41:33.905992"
+    },
+    {
+      "english": "Take the first street on your left.",
+      "korean": "왼쪽 첫 번째 길로 가세요.",
+      "transliteration": "Oenjjog cheot beon-jae gil-lo gaseyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-04T18:41:33.905993"
     }
   ],
-  "last_updated": "2026-12-04T10:59:51.103402"
+  "last_updated": "2026-12-04T18:41:33.905995"
 }
