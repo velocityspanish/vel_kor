@@ -32766,7 +32766,28 @@
       "transliteration": "Oneul gibbun joayo, ma-eumi gabeowoyo.",
       "category": "Joy",
       "generated_at": "2026-12-04T04:03:21.979891"
+    },
+    {
+      "english": "I hurt my head, can you help?",
+      "korean": "머리가 아파요, 도와주실 수 있어요?",
+      "transliteration": "Meoriga apayo, dowa jusil su isseoyo?",
+      "category": "Body Parts",
+      "generated_at": "2026-12-04T10:59:51.103384"
+    },
+    {
+      "english": "My teeth are sensitive to cold.",
+      "korean": "이 시리면 너무 아파요.",
+      "transliteration": "I sirimyeon neomu apayo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-04T10:59:51.103399"
+    },
+    {
+      "english": "I bumped my knee on the table.",
+      "korean": "무릎을 탁자에 부딪혔어요.",
+      "transliteration": "Mureupeul takjare budipheosseoyo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-04T10:59:51.103401"
     }
   ],
-  "last_updated": "2026-12-04T04:03:21.979893"
+  "last_updated": "2026-12-04T10:59:51.103402"
 }
