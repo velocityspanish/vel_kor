@@ -32745,7 +32745,28 @@
       "transliteration": "Geokjeongi keodo, jageun yeonseubi igyeo",
       "category": "Motivation",
       "generated_at": "2026-12-03T22:17:57.151908"
+    },
+    {
+      "english": "I’m genuinely happy right now, yes.",
+      "korean": "지금 정말 기뻐요, 맞아요.",
+      "transliteration": "Jigeum jeongmal gippeoyo, majayo.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T04:03:21.979875"
+    },
+    {
+      "english": "Let’s laugh together, it’s relaxing.",
+      "korean": "우리 같이 웃어요, 편해요.",
+      "transliteration": "Uri gachi useoyo, pyeonhaeyo.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T04:03:21.979889"
+    },
+    {
+      "english": "Good vibes today, I feel lighter.",
+      "korean": "오늘 기분 좋아요, 마음이 가벼워요.",
+      "transliteration": "Oneul gibbun joayo, ma-eumi gabeowoyo.",
+      "category": "Joy",
+      "generated_at": "2026-12-04T04:03:21.979891"
     }
   ],
-  "last_updated": "2026-12-03T22:17:57.151910"
+  "last_updated": "2026-12-04T04:03:21.979893"
 }
