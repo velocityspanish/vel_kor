@@ -32850,7 +32850,28 @@
       "transliteration": "I gimchi jeongmal masisseoyo",
       "category": "Food",
       "generated_at": "2026-12-05T11:41:02.061590"
+    },
+    {
+      "english": "I need this in my size, please.",
+      "korean": "이거 제 사이즈로 주세요.",
+      "transliteration": "Igeo je saijeuro juseyo.",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T18:37:38.511471"
+    },
+    {
+      "english": "Can I see this in person?",
+      "korean": "이거 직접 볼 수 있을까요?",
+      "transliteration": "Igeo jikjeop bol su isseulkkayo?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T18:37:38.511483"
+    },
+    {
+      "english": "Is there a discount today?",
+      "korean": "오늘 할인해요?",
+      "transliteration": "Oneul inhae hayo?",
+      "category": "Shopping",
+      "generated_at": "2026-12-05T18:37:38.511485"
     }
   ],
-  "last_updated": "2026-12-05T11:41:02.061593"
+  "last_updated": "2026-12-05T18:37:38.511487"
 }
