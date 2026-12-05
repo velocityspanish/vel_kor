@@ -32829,7 +32829,28 @@
       "transliteration": "Cheoncheonhi yo, geudameum georeumeul golayo",
       "category": "Self Improvement",
       "generated_at": "2026-12-05T03:30:29.106684"
+    },
+    {
+      "english": "I want some spicy noodles, please.",
+      "korean": "매운 국수 좀 주세요.",
+      "transliteration": "Maeun guksu jom juseyo",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:41:02.061575"
+    },
+    {
+      "english": "Can I have a refill of water?",
+      "korean": "물 리필해 주실 수 있어요?",
+      "transliteration": "Mul riphilhae jusil su isseoyo",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:41:02.061589"
+    },
+    {
+      "english": "This kimchi is so delicious.",
+      "korean": "이 김치 정말 맛있어요.",
+      "transliteration": "I gimchi jeongmal masisseoyo",
+      "category": "Food",
+      "generated_at": "2026-12-05T11:41:02.061590"
     }
   ],
-  "last_updated": "2026-12-05T03:30:29.106685"
+  "last_updated": "2026-12-05T11:41:02.061593"
 }
