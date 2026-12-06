@@ -32871,7 +32871,28 @@
       "transliteration": "Oneul inhae hayo?",
       "category": "Shopping",
       "generated_at": "2026-12-05T18:37:38.511485"
+    },
+    {
+      "english": "I want to review my spending.",
+      "korean": "지출 내역을 확인하고 싶어요.",
+      "transliteration": "Jichul naegyeogeul hwaginhago sipeoyo",
+      "category": "Finance",
+      "generated_at": "2026-12-06T03:07:59.090547"
+    },
+    {
+      "english": "How much is left in my budget?",
+      "korean": "예산에 얼마나 남았어요?",
+      "transliteration": "Yesan-e eolmana namasseoyo",
+      "category": "Finance",
+      "generated_at": "2026-12-06T03:07:59.090560"
+    },
+    {
+      "english": "I need to pay my credit card.",
+      "korean": "신용카드 값을 내야 해요.",
+      "transliteration": "Sinyongkadeu gaps-eul naeya haeyo",
+      "category": "Finance",
+      "generated_at": "2026-12-06T03:07:59.090562"
     }
   ],
-  "last_updated": "2026-12-05T18:37:38.511487"
+  "last_updated": "2026-12-06T03:07:59.090564"
 }
