@@ -32913,7 +32913,28 @@
       "transliteration": "우리 함께 지금을 즐기자.",
       "category": "Happiness",
       "generated_at": "2026-12-06T11:37:32.914187"
+    },
+    {
+      "english": "Hi, how are you today?",
+      "korean": "안녕하세요, 오늘 잘 지내요?",
+      "transliteration": "Annyeonghaseyo, oneul jal jinaeyo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-06T18:30:59.141043"
+    },
+    {
+      "english": "Yes, I understand what you mean.",
+      "korean": "네, 무슨 말인지 알겠어요.",
+      "transliteration": "Ne, museun marinji algesseoyo",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-06T18:30:59.141061"
+    },
+    {
+      "english": "Where is the nearest train station?",
+      "korean": "가장 가까운 역이 어디예요?",
+      "transliteration": "Gajang gakkaun yeogi eodiyeoyo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-06T18:30:59.141063"
     }
   ],
-  "last_updated": "2026-12-06T11:37:32.914189"
+  "last_updated": "2026-12-06T18:30:59.141065"
 }
