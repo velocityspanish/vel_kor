@@ -32934,7 +32934,28 @@
       "transliteration": "Gajang gakkaun yeogi eodiyeoyo?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-06T18:30:59.141063"
+    },
+    {
+      "english": "Thank you, I really needed this.",
+      "korean": "정말 고마워요, 정말 필요했어요.",
+      "transliteration": "Jeongmal gomawoyo, jeongmal piryohesseoyo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-07T03:13:05.280663"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "korean": "먼저 연락해줘서 고마워요.",
+      "transliteration": "Meonjeo yeonrakhaejwoseo gomawoyo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-07T03:13:05.280676"
+    },
+    {
+      "english": "I appreciate your patience with me.",
+      "korean": "제게 기다려주셔서 감사합니다.",
+      "transliteration": "Jega gidaryeojusyeoseo gamsahamnida.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-07T03:13:05.280678"
     }
   ],
-  "last_updated": "2026-12-06T18:30:59.141065"
+  "last_updated": "2026-12-07T03:13:05.280680"
 }
