@@ -32955,7 +32955,28 @@
       "transliteration": "Jega gidaryeojusyeoseo gamsahamnida.",
       "category": "Gratitude",
       "generated_at": "2026-12-07T03:13:05.280678"
+    },
+    {
+      "english": "Hang in there, you can do it.",
+      "korean": "버텨 봐요, 할 수 있어요.",
+      "transliteration": "Beoteo bwayo, hal su isseoyo.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T12:57:28.253000"
+    },
+    {
+      "english": "We’ll get better, step by step.",
+      "korean": "천천히 나아질 거예요, 한 걸음씩.",
+      "transliteration": "Cheoncheonhi naa jilgeoyo, han georeumssik.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T12:57:28.253014"
+    },
+    {
+      "english": "Even so, keep moving forward.",
+      "korean": "그래도 계속 앞으로 가요.",
+      "transliteration": "Geuraedo gyesok eopsuro gayo.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T12:57:28.253016"
     }
   ],
-  "last_updated": "2026-12-07T03:13:05.280680"
+  "last_updated": "2026-12-07T12:57:28.253018"
 }
