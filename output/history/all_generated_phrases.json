@@ -33039,7 +33039,28 @@
       "transliteration": "Saeng-gak-eul arachigo, pyeonanhae jwo",
       "category": "Inner Peace",
       "generated_at": "2026-12-08T14:10:09.259408"
+    },
+    {
+      "english": "Can you help me connect Wi‑Fi, please?",
+      "korean": "와이파이 연결 좀 도와줄 수 있어요?",
+      "transliteration": "Waipai yeollyeol jom dowa jul su isseoyo?",
+      "category": "Technology",
+      "generated_at": "2026-12-08T21:44:08.993605"
+    },
+    {
+      "english": "My Bluetooth keeps disconnecting, again.",
+      "korean": "블루투스가 자꾸 끊어져요, 또.",
+      "transliteration": "Beullutuseu-ga jaggu kkeunieojyeoyo, tto.",
+      "category": "Technology",
+      "generated_at": "2026-12-08T21:44:08.993644"
+    },
+    {
+      "english": "I can’t log in, my password is wrong.",
+      "korean": "로그인이 안 돼요, 비밀번호가 틀렸어요.",
+      "transliteration": "Logeuin-i an dwaeyo, bimilbeonho-ga tilleosseo-yo.",
+      "category": "Technology",
+      "generated_at": "2026-12-08T21:44:08.993648"
     }
   ],
-  "last_updated": "2026-12-08T14:10:09.259411"
+  "last_updated": "2026-12-08T21:44:08.993651"
 }
