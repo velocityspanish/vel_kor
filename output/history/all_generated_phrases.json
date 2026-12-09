@@ -33081,7 +33081,28 @@
       "transliteration": "Son japgo gachi sum swija.",
       "category": "Love",
       "generated_at": "2026-12-09T06:53:00.623196"
+    },
+    {
+      "english": "I’m cheering for our team today, loudly.",
+      "korean": "오늘 우리 팀을 큰소리로 응원해요.",
+      "transliteration": "Oneul uri tim-eul geun-sori-ro uwonhaeyo",
+      "category": "Sports",
+      "generated_at": "2026-12-09T16:13:53.327517"
+    },
+    {
+      "english": "The game starts in five minutes.",
+      "korean": "경기 시작이 5분 남았어요.",
+      "transliteration": "Gyeonggi sijagi o-bun namasseoyo",
+      "category": "Sports",
+      "generated_at": "2026-12-09T16:13:53.327533"
+    },
+    {
+      "english": "I’ll run drills, then stretch.",
+      "korean": "저는 훈련하고 나서 스트레칭할게요.",
+      "transliteration": "Jeoneun hunryeonhago naseo seu-teu-rech-inghalgeyo",
+      "category": "Sports",
+      "generated_at": "2026-12-09T16:13:53.327535"
     }
   ],
-  "last_updated": "2026-12-09T06:53:00.623198"
+  "last_updated": "2026-12-09T16:13:53.327537"
 }
