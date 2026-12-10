@@ -33144,7 +33144,28 @@
       "transliteration": "Ije tas-reun geuman, gwaenchanheul geoyeyo.",
       "category": "Forgiveness",
       "generated_at": "2026-12-10T10:17:44.200139"
+    },
+    {
+      "english": "Merry Christmas, have a wonderful day.",
+      "korean": "크리스마스 즐겁게 보내세요, 좋은 하루 되세요.",
+      "transliteration": "Keuriseumaseu jeulgobge bonaeseyo, joheun haru doeseyo",
+      "category": "Holidays",
+      "generated_at": "2026-12-10T17:56:58.727625"
+    },
+    {
+      "english": "Happy New Year, let's celebrate together.",
+      "korean": "새해 복 많이 받으세요, 우리 같이 축하해요.",
+      "transliteration": "Saehae bok mani badeuseyo, uri gachi chukahaeyo",
+      "category": "Holidays",
+      "generated_at": "2026-12-10T17:56:58.727642"
+    },
+    {
+      "english": "Happy birthday, I hope you feel great.",
+      "korean": "생일 축하해요, 기분 좋게 보내요.",
+      "transliteration": "Saengil chukahaeyo, gibun johge bonaeyo",
+      "category": "Holidays",
+      "generated_at": "2026-12-10T17:56:58.727643"
     }
   ],
-  "last_updated": "2026-12-10T10:17:44.200140"
+  "last_updated": "2026-12-10T17:56:58.727646"
 }
