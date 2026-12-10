@@ -33123,7 +33123,28 @@
       "transliteration": "Gabeowoon daehoaro jasin-gam kiwooyo",
       "category": "Purpose",
       "generated_at": "2026-12-10T00:34:43.234766"
+    },
+    {
+      "english": "I forgive you, and I mean it.",
+      "korean": "나는 진심으로 용서할게요.",
+      "transliteration": "Naneun jinsimeuro yongseohal geoyo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T10:17:44.200119"
+    },
+    {
+      "english": "I’m letting this go, starting now.",
+      "korean": "이제 놓아버릴게요, 지금부터요.",
+      "transliteration": "Ije nossabilleyo, jigeumbuteoyo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T10:17:44.200137"
+    },
+    {
+      "english": "No more blame, we can be okay.",
+      "korean": "이제 탓은 그만, 괜찮을 거예요.",
+      "transliteration": "Ije tas-reun geuman, gwaenchanheul geoyeyo.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-10T10:17:44.200139"
     }
   ],
-  "last_updated": "2026-12-10T00:34:43.234767"
+  "last_updated": "2026-12-10T10:17:44.200140"
 }
