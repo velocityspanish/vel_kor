@@ -33207,7 +33207,28 @@
       "transliteration": "Jigeum baega jom apayo.",
       "category": "Health",
       "generated_at": "2026-12-11T11:29:57.122414"
+    },
+    {
+      "english": "The river sounds so calming, today.",
+      "korean": "강 소리가 정말 잔잔해요, 오늘.",
+      "transliteration": "Gang soriga jeongmal janjanaeyo, oneul.",
+      "category": "Nature",
+      "generated_at": "2026-12-11T19:14:09.242256"
+    },
+    {
+      "english": "Clouds are moving fast, I think.",
+      "korean": "구름이 빠르게 지나가네요, 저도요.",
+      "transliteration": "Gureumi ppareuge jinagane, jeodo yo.",
+      "category": "Nature",
+      "generated_at": "2026-12-11T19:14:09.242270"
+    },
+    {
+      "english": "That wind feels cool on my face.",
+      "korean": "저 바람이 얼굴에 시원해요.",
+      "transliteration": "Jeo barami eolgure seewonahaeyo.",
+      "category": "Nature",
+      "generated_at": "2026-12-11T19:14:09.242272"
     }
   ],
-  "last_updated": "2026-12-11T11:29:57.122416"
+  "last_updated": "2026-12-11T19:14:09.242274"
 }
