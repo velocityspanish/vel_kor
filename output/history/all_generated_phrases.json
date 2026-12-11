@@ -33165,7 +33165,28 @@
       "transliteration": "Saengil chukahaeyo, gibun johge bonaeyo",
       "category": "Holidays",
       "generated_at": "2026-12-10T17:56:58.727643"
+    },
+    {
+      "english": "Take your time, I’m listening closely.",
+      "korean": "천천히 해도 돼요, 잘 들어요.",
+      "transliteration": "Cheoncheonhi haedo dwaeyo, jal deureoyo.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-11T03:01:52.393556"
+    },
+    {
+      "english": "What does this word mean exactly?",
+      "korean": "이 단어는 정확히 무슨 뜻이에요?",
+      "transliteration": "I dan-eoneun jeonghaghi museun tteushieyo?",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-11T03:01:52.393569"
+    },
+    {
+      "english": "I’ll try again, don’t worry.",
+      "korean": "다시 해볼게요, 걱정 마세요.",
+      "transliteration": "Dasi haebolgeyo, geokjeong maseyo.",
+      "category": "Common Expressions",
+      "generated_at": "2026-12-11T03:01:52.393570"
     }
   ],
-  "last_updated": "2026-12-10T17:56:58.727646"
+  "last_updated": "2026-12-11T03:01:52.393572"
 }
