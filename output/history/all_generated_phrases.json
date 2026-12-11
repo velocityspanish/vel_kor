@@ -33186,7 +33186,28 @@
       "transliteration": "Dasi haebolgeyo, geokjeong maseyo.",
       "category": "Common Expressions",
       "generated_at": "2026-12-11T03:01:52.393570"
+    },
+    {
+      "english": "I’m feeling a little under the weather.",
+      "korean": "몸이 좀 안 좋아요.",
+      "transliteration": "Momi jom an joayo.",
+      "category": "Health",
+      "generated_at": "2026-12-11T11:29:57.122396"
+    },
+    {
+      "english": "I have a headache, it won’t go away.",
+      "korean": "두통이 계속돼요.",
+      "transliteration": "Duotngi gyesokdwaeyo.",
+      "category": "Health",
+      "generated_at": "2026-12-11T11:29:57.122412"
+    },
+    {
+      "english": "My stomach feels upset right now.",
+      "korean": "지금 배가 좀 아파요.",
+      "transliteration": "Jigeum baega jom apayo.",
+      "category": "Health",
+      "generated_at": "2026-12-11T11:29:57.122414"
     }
   ],
-  "last_updated": "2026-12-11T03:01:52.393572"
+  "last_updated": "2026-12-11T11:29:57.122416"
 }
