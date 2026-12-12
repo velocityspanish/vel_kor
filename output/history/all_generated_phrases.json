@@ -33228,7 +33228,28 @@
       "transliteration": "Jeo barami eolgure seewonahaeyo.",
       "category": "Nature",
       "generated_at": "2026-12-11T19:14:09.242272"
+    },
+    {
+      "english": "Breathe, and wait without checking.",
+      "korean": "숨을 쉬고, 확인하지 말고 기다려요.",
+      "transliteration": "Sumeul swigo, hwaginaji malgo gidaryeoyo",
+      "category": "Patience",
+      "generated_at": "2026-12-12T03:01:55.080709"
+    },
+    {
+      "english": "Take your time, you’ll get there.",
+      "korean": "천천히 해도, 다 결국 돼요.",
+      "transliteration": "Cheoncheonhi haedo, da gyeokkyeol dwaeyo",
+      "category": "Patience",
+      "generated_at": "2026-12-12T03:01:55.080725"
+    },
+    {
+      "english": "Even slow days, still move forward.",
+      "korean": "느려도, 분명 앞으로 가고 있어요.",
+      "transliteration": "Neuryeodo, bunmyeong apeuro gago isseoyo",
+      "category": "Patience",
+      "generated_at": "2026-12-12T03:01:55.080728"
     }
   ],
-  "last_updated": "2026-12-11T19:14:09.242274"
+  "last_updated": "2026-12-12T03:01:55.080730"
 }
