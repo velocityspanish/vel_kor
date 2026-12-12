@@ -33270,7 +33270,28 @@
       "transliteration": "Cheoncheonhi nokko, dasi sum swieoyo.",
       "category": "Positive Life",
       "generated_at": "2026-12-12T11:47:50.188651"
+    },
+    {
+      "english": "I wake up at six every day.",
+      "korean": "저는 매일 여섯 시에 일어나요.",
+      "transliteration": "Jeoneun maeil yeoseot si-e ireona-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T17:54:55.843016"
+    },
+    {
+      "english": "I make my bed right away.",
+      "korean": "저는 바로 침대를 정리해요.",
+      "transliteration": "Jeoneun baro chimda-reul jeongnihae-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T17:54:55.843027"
+    },
+    {
+      "english": "I brush my teeth, then rinse.",
+      "korean": "저는 양치하고 나서 가글해요.",
+      "transliteration": "Jeoneun yangchi-hago naseo gageulhae-yo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-12T17:54:55.843029"
     }
   ],
-  "last_updated": "2026-12-12T11:47:50.188653"
+  "last_updated": "2026-12-12T17:54:55.843031"
 }
