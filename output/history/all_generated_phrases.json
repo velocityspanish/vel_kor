@@ -33333,7 +33333,28 @@
       "transliteration": "Naneun nareul mideo, han beon-e hana-ssik",
       "category": "Confidence",
       "generated_at": "2026-12-13T09:32:13.055311"
+    },
+    {
+      "english": "You’re closer than you think, today.",
+      "korean": "생각보다 더 가까워요, 오늘.",
+      "transliteration": "Saenggakboda deo gakkaowoyo, oneul.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T17:15:54.411988"
+    },
+    {
+      "english": "Keep practicing, even after a bad day.",
+      "korean": "힘든 날이어도 계속 연습해요.",
+      "transliteration": "Himdeun nalieodo gyesok yeonseubhaeyo.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T17:15:54.411999"
+    },
+    {
+      "english": "Mistakes happen, learn from them kindly.",
+      "korean": "실수는 생겨요, 잘 배워요.",
+      "transliteration": "Silsuneun saenggyeoyo, jal baewoeyo.",
+      "category": "Motivation",
+      "generated_at": "2026-12-13T17:15:54.412001"
     }
   ],
-  "last_updated": "2026-12-13T09:32:13.055313"
+  "last_updated": "2026-12-13T17:15:54.412003"
 }
