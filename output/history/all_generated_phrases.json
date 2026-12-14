@@ -33354,7 +33354,28 @@
       "transliteration": "Silsuneun saenggyeoyo, jal baewoeyo.",
       "category": "Motivation",
       "generated_at": "2026-12-13T17:15:54.412001"
+    },
+    {
+      "english": "Wow, that puppy is so playful.",
+      "korean": "와, 저 강아지 정말 장난꾸러기네.",
+      "transliteration": "Wa, jeo gangaj i jeongmal j anangkkureog i ne.",
+      "category": "Animals",
+      "generated_at": "2026-12-14T01:34:10.460520"
+    },
+    {
+      "english": "Your cat looks cozy right now.",
+      "korean": "너 고양이 지금 너무 편해 보인다.",
+      "transliteration": "Neo goyang i jigeum neo mu pyeonhae bonda.",
+      "category": "Animals",
+      "generated_at": "2026-12-14T01:34:10.460533"
+    },
+    {
+      "english": "That turtle is moving really slowly.",
+      "korean": "저 거북이 진짜 천천히 가네.",
+      "transliteration": "Jeo geobuk i jinjjae cheoncheonhi gane.",
+      "category": "Animals",
+      "generated_at": "2026-12-14T01:34:10.460534"
     }
   ],
-  "last_updated": "2026-12-13T17:15:54.412003"
+  "last_updated": "2026-12-14T01:34:10.460536"
 }
