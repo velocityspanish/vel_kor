@@ -33438,7 +33438,28 @@
       "transliteration": "I yangmal jinjja ttatteuthae boyeoyo.",
       "category": "Clothes",
       "generated_at": "2026-12-15T07:18:59.749059"
+    },
+    {
+      "english": "I’ll send it to you today, okay?",
+      "korean": "오늘 보내 드릴게요, 괜찮아요?",
+      "transliteration": "Oneul bonae deurilgeyo, gwaenchanayo?",
+      "category": "Work",
+      "generated_at": "2026-12-15T15:59:15.814431"
+    },
+    {
+      "english": "Can you review this before tomorrow?",
+      "korean": "내일까지 이거 검토해 주실 수 있어요?",
+      "transliteration": "Naeilkkaji igeo geomtohae jusil su isseoyo?",
+      "category": "Work",
+      "generated_at": "2026-12-15T15:59:15.814446"
+    },
+    {
+      "english": "Let’s wrap this up and go.",
+      "korean": "이쯤에서 마무리하고 가요.",
+      "transliteration": "Ijjeumeseo mamurihago gayo.",
+      "category": "Work",
+      "generated_at": "2026-12-15T15:59:15.814447"
     }
   ],
-  "last_updated": "2026-12-15T07:18:59.749061"
+  "last_updated": "2026-12-15T15:59:15.814449"
 }
