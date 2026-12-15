@@ -33459,7 +33459,28 @@
       "transliteration": "Ijjeumeseo mamurihago gayo.",
       "category": "Work",
       "generated_at": "2026-12-15T15:59:15.814447"
+    },
+    {
+      "english": "Let’s start at 9:30 sharp, okay?",
+      "korean": "아홉 시 삼십 분에 시작하자, 좋아요?",
+      "transliteration": "Ahop sh i samship bun-e sijakha-ja, joayo?",
+      "category": "Time",
+      "generated_at": "2026-12-15T22:52:51.644338"
+    },
+    {
+      "english": "I’ll call you at noon today.",
+      "korean": "오늘 정오에 전화할게요.",
+      "transliteration": "Oneul jeong-o-e jeonhwahalgeyo.",
+      "category": "Time",
+      "generated_at": "2026-12-15T22:52:51.644350"
+    },
+    {
+      "english": "The meeting starts at ten, exactly.",
+      "korean": "회의는 열 시 정각에 시작해요.",
+      "transliteration": "Hoeui-neun yeol si jeonggak-e sijakhaeyo.",
+      "category": "Time",
+      "generated_at": "2026-12-15T22:52:51.644352"
     }
   ],
-  "last_updated": "2026-12-15T15:59:15.814449"
+  "last_updated": "2026-12-15T22:52:51.644354"
 }
