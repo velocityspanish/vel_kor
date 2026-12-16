@@ -33543,7 +33543,28 @@
       "transliteration": "Bakmulgwaneun myeot si-e datayo?",
       "category": "Travel",
       "generated_at": "2026-12-16T14:06:45.431721"
+    },
+    {
+      "english": "Be kind, even in a rush.",
+      "korean": "바쁠 때도, 친절하게 말해요.",
+      "transliteration": "Bappeul ttaedo, chinjeolhage malhaeyo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T19:47:11.501674"
+    },
+    {
+      "english": "Offer help, without being asked.",
+      "korean": "도와달란 말 없이도, 먼저 도와줘요.",
+      "transliteration": "Dovaydaran mal eopsido, meonjeo dwayo jwo yo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T19:47:11.501688"
+    },
+    {
+      "english": "Speak softly, it helps people.",
+      "korean": "부드럽게 말해요, 사람 마음이 편해요.",
+      "transliteration": "Budeureopge malhaeyo, saram maeumi pyeonhaeyo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-16T19:47:11.501690"
     }
   ],
-  "last_updated": "2026-12-16T14:06:45.431723"
+  "last_updated": "2026-12-16T19:47:11.501693"
 }
