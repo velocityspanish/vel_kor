@@ -33501,7 +33501,28 @@
       "transliteration": "Apa-do, ttokpparo seoyo.",
       "category": "Courage",
       "generated_at": "2026-12-16T04:39:24.670793"
+    },
+    {
+      "english": "I’m thinking about you tonight.",
+      "korean": "오늘 밤, 너 생각이 나.",
+      "transliteration": "Oneul bam, neo saenggagega na.",
+      "category": "Relationships",
+      "generated_at": "2026-12-16T09:45:26.457465"
+    },
+    {
+      "english": "Text me when you’re free.",
+      "korean": "시간 되면, 나한테 연락해.",
+      "transliteration": "Sigand doemyeon, nahante yeonlakhhae.",
+      "category": "Relationships",
+      "generated_at": "2026-12-16T09:45:26.457482"
+    },
+    {
+      "english": "We should catch up this week.",
+      "korean": "이번 주에, 우리 만나서 얘기하자.",
+      "transliteration": "Ibeon ju-e, uri mannaseo yaegi haza.",
+      "category": "Relationships",
+      "generated_at": "2026-12-16T09:45:26.457483"
     }
   ],
-  "last_updated": "2026-12-16T04:39:24.670795"
+  "last_updated": "2026-12-16T09:45:26.457485"
 }
