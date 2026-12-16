@@ -33522,7 +33522,28 @@
       "transliteration": "Ibeon ju-e, uri mannaseo yaegi haza.",
       "category": "Relationships",
       "generated_at": "2026-12-16T09:45:26.457483"
+    },
+    {
+      "english": "Do I need a reservation for entry?",
+      "korean": "입장하려면 예약해야 해요?",
+      "transliteration": "Ibjangharyeomyeon yeyakyahaeyo?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T14:06:45.431698"
+    },
+    {
+      "english": "Is there a locker I can use?",
+      "korean": "쓸 수 있는 보관함이 있어요?",
+      "transliteration": "Ssul su inneun bogwahan-i isseoyo?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T14:06:45.431720"
+    },
+    {
+      "english": "What time does the museum close?",
+      "korean": "박물관은 몇 시에 닫아요?",
+      "transliteration": "Bakmulgwaneun myeot si-e datayo?",
+      "category": "Travel",
+      "generated_at": "2026-12-16T14:06:45.431721"
     }
   ],
-  "last_updated": "2026-12-16T09:45:26.457485"
+  "last_updated": "2026-12-16T14:06:45.431723"
 }
