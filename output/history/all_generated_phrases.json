@@ -33585,7 +33585,28 @@
       "transliteration": "Sonmogi il kkeutnamyeon ukssinggeoryeoyo.",
       "category": "Body Parts",
       "generated_at": "2026-12-17T02:08:24.799480"
+    },
+    {
+      "english": "You’re improving, even if it’s small.",
+      "korean": "작아도 넌 분명 좋아지고 있어.",
+      "transliteration": "Jakado neon bunmyeong johajigo isseo",
+      "category": "Success",
+      "generated_at": "2026-12-17T09:29:17.925979"
+    },
+    {
+      "english": "Keep practicing, your Korean will stick.",
+      "korean": "계속 연습해, 말이 남을 거야.",
+      "transliteration": "Gyesok yeonseuphae, mari nam-eul geoya",
+      "category": "Success",
+      "generated_at": "2026-12-17T09:29:17.925996"
+    },
+    {
+      "english": "One more try, you’ll sound natural.",
+      "korean": "한 번 더 해봐, 자연스러워질 거야.",
+      "transliteration": "Han beon deo haebwa, jayeonseureowojil geoya",
+      "category": "Success",
+      "generated_at": "2026-12-17T09:29:17.925997"
     }
   ],
-  "last_updated": "2026-12-17T02:08:24.799482"
+  "last_updated": "2026-12-17T09:29:17.925999"
 }
