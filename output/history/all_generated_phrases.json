@@ -33564,7 +33564,28 @@
       "transliteration": "Budeureopge malhaeyo, saram maeumi pyeonhaeyo.",
       "category": "Kindness",
       "generated_at": "2026-12-16T19:47:11.501690"
+    },
+    {
+      "english": "My back hurts, it feels stiff.",
+      "korean": "허리가 아파요, 뻣뻣해요.",
+      "transliteration": "Heoriga apayo, bds bds hae yo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T02:08:24.799461"
+    },
+    {
+      "english": "My shoulder hurts when I move.",
+      "korean": "어깨가 아파요, 움직일 때요.",
+      "transliteration": "Eokkaega apayo, ujik il ttaeyo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T02:08:24.799476"
+    },
+    {
+      "english": "My wrist feels sore after work.",
+      "korean": "손목이 일 끝나면 욱신거려요.",
+      "transliteration": "Sonmogi il kkeutnamyeon ukssinggeoryeoyo.",
+      "category": "Body Parts",
+      "generated_at": "2026-12-17T02:08:24.799480"
     }
   ],
-  "last_updated": "2026-12-16T19:47:11.501693"
+  "last_updated": "2026-12-17T02:08:24.799482"
 }
