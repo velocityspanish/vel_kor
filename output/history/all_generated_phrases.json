@@ -33606,7 +33606,28 @@
       "transliteration": "Han beon deo haebwa, jayeonseureowojil geoya",
       "category": "Success",
       "generated_at": "2026-12-17T09:29:17.925997"
+    },
+    {
+      "english": "This rhythm feels amazing, wow.",
+      "korean": "이 리듬 너무 신나요, 와.",
+      "transliteration": "I riddum neomu sinanayo, wa.",
+      "category": "Music",
+      "generated_at": "2026-12-17T16:15:47.423749"
+    },
+    {
+      "english": "Play it softly, please.",
+      "korean": "조용히 틀어 주세요.",
+      "transliteration": "Joyonghi teulkeo juseyo.",
+      "category": "Music",
+      "generated_at": "2026-12-17T16:15:47.423768"
+    },
+    {
+      "english": "Which station is this song on?",
+      "korean": "이 노래 어디 채널이에요?",
+      "transliteration": "I norae eodi chaeneol-ieyo?",
+      "category": "Music",
+      "generated_at": "2026-12-17T16:15:47.423770"
     }
   ],
-  "last_updated": "2026-12-17T09:29:17.925999"
+  "last_updated": "2026-12-17T16:15:47.423771"
 }
