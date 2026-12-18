@@ -33648,7 +33648,28 @@
       "transliteration": "Najunge hanbok ibeo bwayo.",
       "category": "Culture",
       "generated_at": "2026-12-18T01:19:09.957449"
+    },
+    {
+      "english": "Could I get a side salad, please?",
+      "korean": "사이드 샐러드 하나 주세요.",
+      "transliteration": "Saideu ssallodeu hana juseyo",
+      "category": "Food",
+      "generated_at": "2026-12-18T09:19:55.965591"
+    },
+    {
+      "english": "The ramen smells amazing, wow.",
+      "korean": "라면 냄새가 정말 좋아요.",
+      "transliteration": "Ramyeon naemsaega jeongmal joayo",
+      "category": "Food",
+      "generated_at": "2026-12-18T09:19:55.965606"
+    },
+    {
+      "english": "Is this soup mild or spicy?",
+      "korean": "이 국은 순해요, 매워요?",
+      "transliteration": "I guk-eun sunhaeyo, maewoyo",
+      "category": "Food",
+      "generated_at": "2026-12-18T09:19:55.965608"
     }
   ],
-  "last_updated": "2026-12-18T01:19:09.957450"
+  "last_updated": "2026-12-18T09:19:55.965610"
 }
