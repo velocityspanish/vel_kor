@@ -33795,7 +33795,28 @@
       "transliteration": "Yeori nayo, mome ttukewoyo.",
       "category": "Health",
       "generated_at": "2026-12-20T09:10:14.554391"
+    },
+    {
+      "english": "I’m grabbing my cleats now, okay?",
+      "korean": "나 지금 축구화 챙길게요, 네?",
+      "transliteration": "Na jigeum chukguhwa chaeng-gileyo, ne?",
+      "category": "Sports",
+      "generated_at": "2026-12-20T15:32:36.624537"
+    },
+    {
+      "english": "Let’s warm up first, then start.",
+      "korean": "먼저 몸 풀고 시작하자.",
+      "transliteration": "Meonjeo mom pulgo sijak-haja",
+      "category": "Sports",
+      "generated_at": "2026-12-20T15:32:36.624550"
+    },
+    {
+      "english": "My knee hurts, so I rest.",
+      "korean": "무릎이 아파서 쉬겠어요.",
+      "transliteration": "Mu-reupi apa-seo swigesseo-yo",
+      "category": "Sports",
+      "generated_at": "2026-12-20T15:32:36.624552"
     }
   ],
-  "last_updated": "2026-12-20T09:10:14.554393"
+  "last_updated": "2026-12-20T15:32:36.624554"
 }
