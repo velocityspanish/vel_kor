@@ -33774,7 +33774,28 @@
       "transliteration": "Naeil iljeongi gyeokjeongdaeyo",
       "category": "Feelings",
       "generated_at": "2026-12-20T00:38:32.207104"
+    },
+    {
+      "english": "I feel dizzy, can you help?",
+      "korean": "어지러워요, 도와주실 수 있어요?",
+      "transliteration": "Eojireowoyo, dowajusil su isseoyo?",
+      "category": "Health",
+      "generated_at": "2026-12-20T09:10:14.554373"
+    },
+    {
+      "english": "My throat hurts, it feels scratchy.",
+      "korean": "목이 아파요, 간질간질해요.",
+      "transliteration": "Mogi apa-yo, ganjilganjilhayo.",
+      "category": "Health",
+      "generated_at": "2026-12-20T09:10:14.554389"
+    },
+    {
+      "english": "I have a fever, I feel hot.",
+      "korean": "열이 나요, 몸이 뜨거워요.",
+      "transliteration": "Yeori nayo, mome ttukewoyo.",
+      "category": "Health",
+      "generated_at": "2026-12-20T09:10:14.554391"
     }
   ],
-  "last_updated": "2026-12-20T00:38:32.207106"
+  "last_updated": "2026-12-20T09:10:14.554393"
 }
