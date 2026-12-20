@@ -33753,7 +33753,28 @@
       "transliteration": "Himdeun naldo eodo neoneun dajeonhae",
       "category": "Friendship",
       "generated_at": "2026-12-19T15:21:57.845591"
+    },
+    {
+      "english": "I’m feeling a bit overwhelmed today,",
+      "korean": "오늘은 좀 벅차요.",
+      "transliteration": "Oneul-eun jom beokchayo",
+      "category": "Feelings",
+      "generated_at": "2026-12-20T00:38:32.207087"
+    },
+    {
+      "english": "Right now, I feel uneasy inside,",
+      "korean": "지금 마음이 불편해요.",
+      "transliteration": "Jigeum maeumi bulpyeonhaeyo",
+      "category": "Feelings",
+      "generated_at": "2026-12-20T00:38:32.207102"
+    },
+    {
+      "english": "I’m nervous about tomorrow’s schedule,",
+      "korean": "내일 일정이 걱정돼요.",
+      "transliteration": "Naeil iljeongi gyeokjeongdaeyo",
+      "category": "Feelings",
+      "generated_at": "2026-12-20T00:38:32.207104"
     }
   ],
-  "last_updated": "2026-12-19T15:21:57.845593"
+  "last_updated": "2026-12-20T00:38:32.207106"
 }
