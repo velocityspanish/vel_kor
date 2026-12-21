@@ -33837,7 +33837,28 @@
       "transliteration": "Dasi malhaeyo, pyeonanhan sogdoro yo",
       "category": "Growth",
       "generated_at": "2026-12-21T01:03:16.555311"
+    },
+    {
+      "english": "Feel joy, even on busy days.",
+      "korean": "바빠도 기쁨을 느껴요.",
+      "transliteration": "Bappado gieubeum-eul neukkyeoyo",
+      "category": "Joy",
+      "generated_at": "2026-12-21T10:18:07.145781"
+    },
+    {
+      "english": "I’m smiling, because it’s a good day.",
+      "korean": "오늘은 좋아서, 웃고 있어요.",
+      "transliteration": "Oneul-eun joaseo, utgo isseoyo",
+      "category": "Joy",
+      "generated_at": "2026-12-21T10:18:07.145795"
+    },
+    {
+      "english": "Let’s talk, and feel lighter together.",
+      "korean": "얘기하며 같이 가벼워져요.",
+      "transliteration": "Yaegihamyeon gachi gabeowojyeoyo",
+      "category": "Joy",
+      "generated_at": "2026-12-21T10:18:07.145797"
     }
   ],
-  "last_updated": "2026-12-21T01:03:16.555313"
+  "last_updated": "2026-12-21T10:18:07.145799"
 }
