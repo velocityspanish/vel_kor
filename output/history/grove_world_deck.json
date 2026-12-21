@@ -1,6 +1,5 @@
 {
   "deck": [
-    "savanna",
     "lavender",
     "mushroom",
     "desert",
@@ -21,7 +20,8 @@
     "snow",
     "sakura",
     "meadow",
-    "nightglow"
+    "nightglow",
+    "savanna"
   ],
-  "updated": "2026-12-21T10:17:57.367319"
+  "updated": "2026-12-21T19:40:40.721874"
 }

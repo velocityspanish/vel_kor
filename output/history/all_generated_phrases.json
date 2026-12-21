@@ -33858,7 +33858,28 @@
       "transliteration": "Yaegihamyeon gachi gabeowojyeoyo",
       "category": "Joy",
       "generated_at": "2026-12-21T10:18:07.145797"
+    },
+    {
+      "english": "I need two more things, please.",
+      "korean": "두 가지 더 필요해요, 부탁해요.",
+      "transliteration": "Du gaji deo pilyohaeyo, butakhaeyo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T19:40:49.496091"
+    },
+    {
+      "english": "Here are three, exactly for you.",
+      "korean": "여기 세 개예요, 딱 너를 위해.",
+      "transliteration": "Yeogi se gaeyeoyo, ttak neoreul wihae.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T19:40:49.496106"
+    },
+    {
+      "english": "Let me get four, just in case.",
+      "korean": "혹시 몰라요, 네 개만 더요.",
+      "transliteration": "Hoksi mollaeyo, ne gaeman deoyo.",
+      "category": "Numbers",
+      "generated_at": "2026-12-21T19:40:49.496107"
     }
   ],
-  "last_updated": "2026-12-21T10:18:07.145799"
+  "last_updated": "2026-12-21T19:40:49.496108"
 }
