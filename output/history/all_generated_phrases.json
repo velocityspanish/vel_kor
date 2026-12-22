@@ -33879,7 +33879,28 @@
       "transliteration": "Hoksi mollaeyo, ne gaeman deoyo.",
       "category": "Numbers",
       "generated_at": "2026-12-21T19:40:49.496107"
+    },
+    {
+      "english": "Did you turn on my hotspot?",
+      "korean": "내 핫스팟 켜 주셨어요?",
+      "transliteration": "Nae hotsseutap kyeo jwo-syeo sseo-yo",
+      "category": "Technology",
+      "generated_at": "2026-12-22T03:11:37.796139"
+    },
+    {
+      "english": "The screen keeps going dark, stop.",
+      "korean": "화면이 자꾸 꺼져요, 멈춰요.",
+      "transliteration": "Hwamyeon-i jakku kkeo-jyeo-yo, meomchweo-yo",
+      "category": "Technology",
+      "generated_at": "2026-12-22T03:11:37.796155"
+    },
+    {
+      "english": "I need to update this app now.",
+      "korean": "이 앱 지금 업데이트해야 해요.",
+      "transliteration": "I aep jigeum eobdeiteu-haeya haeyo",
+      "category": "Technology",
+      "generated_at": "2026-12-22T03:11:37.796157"
     }
   ],
-  "last_updated": "2026-12-21T19:40:49.496108"
+  "last_updated": "2026-12-22T03:11:37.796160"
 }
