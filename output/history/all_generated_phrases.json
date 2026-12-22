@@ -33900,7 +33900,28 @@
       "transliteration": "I aep jigeum eobdeiteu-haeya haeyo",
       "category": "Technology",
       "generated_at": "2026-12-22T03:11:37.796157"
+    },
+    {
+      "english": "The sky is blue today.",
+      "korean": "오늘 하늘이 파래요.",
+      "transliteration": "Oneul haneuri paraeyo",
+      "category": "Colors",
+      "generated_at": "2026-12-22T09:58:32.996407"
+    },
+    {
+      "english": "I like your green jacket.",
+      "korean": "네 초록 재킷이 마음에 들어요.",
+      "transliteration": "Ne chorok jaekisi maeume deureoyo",
+      "category": "Colors",
+      "generated_at": "2026-12-22T09:58:32.996423"
+    },
+    {
+      "english": "This wall looks white and clean.",
+      "korean": "이 벽은 하얗고 깔끔해 보여요.",
+      "transliteration": "I byeogeun hayatgo kkalkkimae boyeoyo",
+      "category": "Colors",
+      "generated_at": "2026-12-22T09:58:32.996424"
     }
   ],
-  "last_updated": "2026-12-22T03:11:37.796160"
+  "last_updated": "2026-12-22T09:58:32.996426"
 }
