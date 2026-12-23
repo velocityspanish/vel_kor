@@ -33984,7 +33984,28 @@
       "transliteration": "Sukjereul tto kkamppakhaess-eoyo.",
       "category": "Education",
       "generated_at": "2026-12-23T09:44:28.635420"
+    },
+    {
+      "english": "I grab a quick glass of water, first.",
+      "korean": "먼저 물 한 잔 마셔요.",
+      "transliteration": "Meonjeo mul han jan mashi-eoyo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-23T17:12:49.397051"
+    },
+    {
+      "english": "I check my phone after waking up.",
+      "korean": "일어나자마자 폰을 확인해요.",
+      "transliteration": "Ir-eon-jama-ja poneul hwaginhaeyo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-23T17:12:49.397063"
+    },
+    {
+      "english": "I wash my face, then dry it.",
+      "korean": "세수하고 얼굴을 닦아요.",
+      "transliteration": "Sesu-hago eolgureul dak-ayo.",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-23T17:12:49.397065"
     }
   ],
-  "last_updated": "2026-12-23T09:44:28.635422"
+  "last_updated": "2026-12-23T17:12:49.397067"
 }
