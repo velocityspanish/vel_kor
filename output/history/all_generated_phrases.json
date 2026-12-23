@@ -33963,7 +33963,28 @@
       "transliteration": "Naneun baeu-neun nareul mideo.",
       "category": "Confidence",
       "generated_at": "2026-12-23T02:03:35.688267"
+    },
+    {
+      "english": "I have class after lunch.",
+      "korean": "점심 후에 수업이 있어요.",
+      "transliteration": "Jeomsim hu-e su-eobi isseoyo.",
+      "category": "Education",
+      "generated_at": "2026-12-23T09:44:28.635404"
+    },
+    {
+      "english": "Can you help me study?",
+      "korean": "공부하는 거 도와줄 수 있어요?",
+      "transliteration": "Gongbuhaneun geo doawajul su isseoyo?",
+      "category": "Education",
+      "generated_at": "2026-12-23T09:44:28.635418"
+    },
+    {
+      "english": "I forgot my homework again.",
+      "korean": "숙제를 또 깜빡했어요.",
+      "transliteration": "Sukjereul tto kkamppakhaess-eoyo.",
+      "category": "Education",
+      "generated_at": "2026-12-23T09:44:28.635420"
     }
   ],
-  "last_updated": "2026-12-23T02:03:35.688269"
+  "last_updated": "2026-12-23T09:44:28.635422"
 }
