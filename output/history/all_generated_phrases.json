@@ -34047,7 +34047,28 @@
       "transliteration": "Dajeongeumeul goreumyeon modeun ge dallaejyeoyo.",
       "category": "Wisdom",
       "generated_at": "2026-12-24T09:59:51.205318"
+    },
+    {
+      "english": "Take a breath, keep moving forward.",
+      "korean": "숨을 한번 쉬고, 계속 앞으로 가요.",
+      "transliteration": "Sum-eul hanbeon swi- go, gyesok apeuro gayo",
+      "category": "Strength",
+      "generated_at": "2026-12-24T17:00:16.406668"
+    },
+    {
+      "english": "You can handle this, step by step.",
+      "korean": "이거 해낼 수 있어요, 한 걸음씩요.",
+      "transliteration": "Igeo hae-nal su isseoyo, han geoleumssikyo",
+      "category": "Strength",
+      "generated_at": "2026-12-24T17:00:16.406682"
+    },
+    {
+      "english": "Say no, and protect your energy.",
+      "korean": "싫다고 말해요, 에너지를 지켜요.",
+      "transliteration": "Sil-eul malhaeyo, eneojil-eul ji-kyeoyo",
+      "category": "Strength",
+      "generated_at": "2026-12-24T17:00:16.406683"
     }
   ],
-  "last_updated": "2026-12-24T09:59:51.205321"
+  "last_updated": "2026-12-24T17:00:16.406684"
 }
