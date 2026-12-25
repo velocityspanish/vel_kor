@@ -34089,7 +34089,28 @@
       "transliteration": "Misoro harureul ikkireo bwa.",
       "category": "Happiness",
       "generated_at": "2026-12-25T02:18:51.780405"
+    },
+    {
+      "english": "You’re doing great, keep going",
+      "korean": "잘하고 있어요, 계속 가요",
+      "transliteration": "Jalmhago isseoyo, gyesok gayo",
+      "category": "Kindness",
+      "generated_at": "2026-12-25T10:03:47.953701"
+    },
+    {
+      "english": "It’s okay to take your time",
+      "korean": "천천히 해도 괜찮아요",
+      "transliteration": "Cheoncheonhi haedo gwaenchanhayo",
+      "category": "Kindness",
+      "generated_at": "2026-12-25T10:03:47.953716"
+    },
+    {
+      "english": "I’m here if you need anything",
+      "korean": "필요한 거 있으면 말해요",
+      "transliteration": "Piryohan geo isseumyeon malhaeyo",
+      "category": "Kindness",
+      "generated_at": "2026-12-25T10:03:47.953717"
     }
   ],
-  "last_updated": "2026-12-25T02:18:51.780407"
+  "last_updated": "2026-12-25T10:03:47.953719"
 }
