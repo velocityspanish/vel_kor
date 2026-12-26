@@ -34131,7 +34131,28 @@
       "transliteration": "Jageun georeum-do jungyohayo, saenggakbodawayo.",
       "category": "Positive Life",
       "generated_at": "2026-12-25T17:01:29.950593"
+    },
+    {
+      "english": "I’ll handle it, just a moment.",
+      "korean": "제가 할게요, 잠깐만요.",
+      "transliteration": "Jega halgeyo, jamkkanmanyo",
+      "category": "Work",
+      "generated_at": "2026-12-26T02:08:53.822916"
+    },
+    {
+      "english": "Please send the files again.",
+      "korean": "파일 다시 보내 주세요.",
+      "transliteration": "Pail da si bona juseyo",
+      "category": "Work",
+      "generated_at": "2026-12-26T02:08:53.822933"
+    },
+    {
+      "english": "Could you confirm the schedule?",
+      "korean": "일정 확인해 주실 수 있어요?",
+      "transliteration": "Iljeong hwag-in hae jusil su isseoyo?",
+      "category": "Work",
+      "generated_at": "2026-12-26T02:08:53.822934"
     }
   ],
-  "last_updated": "2026-12-25T17:01:29.950596"
+  "last_updated": "2026-12-26T02:08:53.822935"
 }
