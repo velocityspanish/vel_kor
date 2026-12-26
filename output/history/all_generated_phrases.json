@@ -34152,7 +34152,28 @@
       "transliteration": "Iljeong hwag-in hae jusil su isseoyo?",
       "category": "Work",
       "generated_at": "2026-12-26T02:08:53.822934"
+    },
+    {
+      "english": "Keep believing, even when it's tough.",
+      "korean": "힘들어도 계속 믿어.",
+      "transliteration": "Himdeureodo gyesok mideo",
+      "category": "Hope",
+      "generated_at": "2026-12-26T09:37:47.095972"
+    },
+    {
+      "english": "Try again, you’ll figure it out.",
+      "korean": "다시 해봐, 결국 풀려.",
+      "transliteration": "Dasi haebwa, gyeolguk pullyeo",
+      "category": "Hope",
+      "generated_at": "2026-12-26T09:37:47.095990"
+    },
+    {
+      "english": "Today is hard, tomorrow gets easier.",
+      "korean": "오늘은 힘들어도 내일은 쉬워져.",
+      "transliteration": "Oneureun himdeureodo naeil eun swiwodjyeo",
+      "category": "Hope",
+      "generated_at": "2026-12-26T09:37:47.095991"
     }
   ],
-  "last_updated": "2026-12-26T02:08:53.822935"
+  "last_updated": "2026-12-26T09:37:47.095993"
 }
