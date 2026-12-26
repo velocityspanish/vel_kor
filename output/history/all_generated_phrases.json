@@ -34173,7 +34173,28 @@
       "transliteration": "Oneureun himdeureodo naeil eun swiwodjyeo",
       "category": "Hope",
       "generated_at": "2026-12-26T09:37:47.095991"
+    },
+    {
+      "english": "Go straight ahead, then follow the road.",
+      "korean": "쭉 곧장 가서 길을 따라가세요.",
+      "transliteration": "Juk gotjang gaseo gireul ttala gaseyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T16:01:04.312095"
+    },
+    {
+      "english": "Turn left at the big intersection.",
+      "korean": "큰 교차로에서 왼쪽으로 도세요.",
+      "transliteration": "Keun gyosaroeseo oenjjokeu ro doseyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T16:01:04.312126"
+    },
+    {
+      "english": "Keep going, and pass the pharmacy.",
+      "korean": "계속 가서 약국 지나가세요.",
+      "transliteration": "Gyesok gaseo yakguk jina gaseyo.",
+      "category": "Directions",
+      "generated_at": "2026-12-26T16:01:04.312128"
     }
   ],
-  "last_updated": "2026-12-26T09:37:47.095993"
+  "last_updated": "2026-12-26T16:01:04.312130"
 }
