@@ -34215,7 +34215,28 @@
       "transliteration": "Sobulgogi deopbabeuro juseyo",
       "category": "Food",
       "generated_at": "2026-12-27T01:19:33.176944"
+    },
+    {
+      "english": "Hi, how’s it going today, friend?",
+      "korean": "안녕, 오늘 잘 지내니?",
+      "transliteration": "Annyeong, oneul jal jinaeni?",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T09:59:27.638024"
+    },
+    {
+      "english": "Nice to see you again today!",
+      "korean": "오늘 또 만나서 반가워!",
+      "transliteration": "Oneul tto mannaseo bangawe!",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T09:59:27.638041"
+    },
+    {
+      "english": "Hope you’re having a smooth day.",
+      "korean": "오늘 하루 편안하길 바랄게.",
+      "transliteration": "Oneul haru pyeonanhal gil baralkke.",
+      "category": "Greetings",
+      "generated_at": "2026-12-27T09:59:27.638043"
     }
   ],
-  "last_updated": "2026-12-27T01:19:33.176946"
+  "last_updated": "2026-12-27T09:59:27.638046"
 }
