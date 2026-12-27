@@ -34236,7 +34236,28 @@
       "transliteration": "Oneul haru pyeonanhal gil baralkke.",
       "category": "Greetings",
       "generated_at": "2026-12-27T09:59:27.638043"
+    },
+    {
+      "english": "Try speaking first, think later.",
+      "korean": "먼저 말해보고, 나중에 생각해요.",
+      "transliteration": "Meonjeo malhaebogo, najunge saenggageoyo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-27T16:48:12.557280"
+    },
+    {
+      "english": "Your effort will show, little by little.",
+      "korean": "노력은 차근차근, 꼭 드러나요.",
+      "transliteration": "Noryeogeun chageunchageun, kkok deureonaeoyo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-27T16:48:12.557298"
+    },
+    {
+      "english": "Stay curious, Korean will open up.",
+      "korean": "호기심을 지켜요, 한국어가 열려요.",
+      "transliteration": "Hogi-simeul jikeoyo, hangugeo-ga yeollyeoyo",
+      "category": "Inspiration",
+      "generated_at": "2026-12-27T16:48:12.557300"
     }
   ],
-  "last_updated": "2026-12-27T09:59:27.638046"
+  "last_updated": "2026-12-27T16:48:12.557302"
 }
