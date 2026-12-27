@@ -34194,7 +34194,28 @@
       "transliteration": "Gyesok gaseo yakguk jina gaseyo.",
       "category": "Directions",
       "generated_at": "2026-12-26T16:01:04.312128"
+    },
+    {
+      "english": "May I get extra rice, please?",
+      "korean": "밥을 더 주세요, 가능할까요?",
+      "transliteration": "Bappeul deo juseyo, ganeunhalkkayo",
+      "category": "Food",
+      "generated_at": "2026-12-27T01:19:33.176926"
+    },
+    {
+      "english": "How spicy is the chicken, really?",
+      "korean": "치킨은 얼마나 맵나요, 정말요?",
+      "transliteration": "Chikin-eun eolmana ma b nayo, jeongmallo",
+      "category": "Food",
+      "generated_at": "2026-12-27T01:19:33.176942"
+    },
+    {
+      "english": "I’d like a beef bulgogi bowl.",
+      "korean": "소불고기 덮밥으로 주세요.",
+      "transliteration": "Sobulgogi deopbabeuro juseyo",
+      "category": "Food",
+      "generated_at": "2026-12-27T01:19:33.176944"
     }
   ],
-  "last_updated": "2026-12-26T16:01:04.312130"
+  "last_updated": "2026-12-27T01:19:33.176946"
 }
