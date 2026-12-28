@@ -34257,7 +34257,28 @@
       "transliteration": "Hogi-simeul jikeoyo, hangugeo-ga yeollyeoyo",
       "category": "Inspiration",
       "generated_at": "2026-12-27T16:48:12.557300"
+    },
+    {
+      "english": "I have a reservation, for tonight.",
+      "korean": "예약했어요, 오늘 저녁이에요.",
+      "transliteration": "Yeyakhaesseoyo, oneul jeonyeokieyo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-28T02:00:01.295314"
+    },
+    {
+      "english": "Do you have a seat available now?",
+      "korean": "지금 자리 비었어요?",
+      "transliteration": "Jigeum jari bieosseoyo?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-28T02:00:01.295326"
+    },
+    {
+      "english": "Could we get the bill, please?",
+      "korean": "계산서 주세요, 부탁드려요.",
+      "transliteration": "Gyesanseo juseyo, butakdeuryeoyo",
+      "category": "Restaurant",
+      "generated_at": "2026-12-28T02:00:01.295328"
     }
   ],
-  "last_updated": "2026-12-27T16:48:12.557302"
+  "last_updated": "2026-12-28T02:00:01.295331"
 }
