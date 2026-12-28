@@ -34278,7 +34278,28 @@
       "transliteration": "Gyesanseo juseyo, butakdeuryeoyo",
       "category": "Restaurant",
       "generated_at": "2026-12-28T02:00:01.295328"
+    },
+    {
+      "english": "Do you have this in black?",
+      "korean": "이거 검정색으로 있어요?",
+      "transliteration": "Igeo geomjeongsaek-euro isseoyo?",
+      "category": "Clothes",
+      "generated_at": "2026-12-28T11:02:42.096080"
+    },
+    {
+      "english": "That hat matches your coat nicely.",
+      "korean": "저 모자는 코트랑 잘 어울려요.",
+      "transliteration": "Jeo momjaneun coteulang jal eoullyeoyo.",
+      "category": "Clothes",
+      "generated_at": "2026-12-28T11:02:42.096092"
+    },
+    {
+      "english": "This sweater is softer than mine.",
+      "korean": "이 스웨터가 내 것보다 더 부드러워요.",
+      "transliteration": "I seuweteoga nae geotboda deo budeureowo yo.",
+      "category": "Clothes",
+      "generated_at": "2026-12-28T11:02:42.096094"
     }
   ],
-  "last_updated": "2026-12-28T02:00:01.295331"
+  "last_updated": "2026-12-28T11:02:42.096096"
 }
