@@ -34341,7 +34341,28 @@
       "transliteration": "Dowajuseyo! Buli nasseoyo!",
       "category": "Emergency",
       "generated_at": "2026-12-29T04:10:56.690062"
+    },
+    {
+      "english": "Please speak a little more slowly, okay?",
+      "korean": "조금만 천천히 말해 주세요, 괜찮아요?",
+      "transliteration": "Jogeumman cheoncheonhi malhae juseyo, gwaenchanayo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T10:40:38.256827"
+    },
+    {
+      "english": "I’m trying to follow you, really.",
+      "korean": "진짜 따라가 보려고 해요.",
+      "transliteration": "Jinjja ttara gayo rigo haeyo",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T10:40:38.256843"
+    },
+    {
+      "english": "Can you say that again, please?",
+      "korean": "그거 다시 말해 주실 수 있어요?",
+      "transliteration": "Geugeo dasi malhae jusil su isseoyo?",
+      "category": "Basic Phrases",
+      "generated_at": "2026-12-29T10:40:38.256845"
     }
   ],
-  "last_updated": "2026-12-29T04:10:56.690064"
+  "last_updated": "2026-12-29T10:40:38.256847"
 }
