@@ -34362,7 +34362,28 @@
       "transliteration": "Geugeo dasi malhae jusil su isseoyo?",
       "category": "Basic Phrases",
       "generated_at": "2026-12-29T10:40:38.256845"
+    },
+    {
+      "english": "Take a breath, slow down a bit.",
+      "korean": "숨 한번 쉬고, 조금 천천히요.",
+      "transliteration": "Sum hanbeon swikgo, jogeum cheoncheonhiyo.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T17:42:34.663005"
+    },
+    {
+      "english": "Ask again, I’ll explain simply.",
+      "korean": "다시 물어봐요, 쉽게 설명할게요.",
+      "transliteration": "Dasi mureobwaeyo, swibge seolmyeonghalgeyo.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T17:42:34.663018"
+    },
+    {
+      "english": "Even small talk helps your confidence.",
+      "korean": "가벼운 대화도 자신감이 커져요.",
+      "transliteration": "Gabeun daehowado jasimgaemi keojeoyo.",
+      "category": "Growth",
+      "generated_at": "2026-12-29T17:42:34.663020"
     }
   ],
-  "last_updated": "2026-12-29T10:40:38.256847"
+  "last_updated": "2026-12-29T17:42:34.663021"
 }
