@@ -34404,7 +34404,28 @@
       "transliteration": "Neowa hamkkeraseo jeongmal dangaengiya",
       "category": "Relationships",
       "generated_at": "2026-12-30T02:34:06.499397"
+    },
+    {
+      "english": "Morning air feels fresh, I love it.",
+      "korean": "아침 공기가 정말 상쾌해요, 너무 좋아요.",
+      "transliteration": "Achim gonggiga jeongmal sangswaeyo, neomu joayo",
+      "category": "Nature",
+      "generated_at": "2026-12-30T10:29:02.314842"
+    },
+    {
+      "english": "The rain is light, thankfully.",
+      "korean": "비가 가볍게 내려서 다행이에요.",
+      "transliteration": "Biga gabyeokge naeryeoseo dahaengieyo",
+      "category": "Nature",
+      "generated_at": "2026-12-30T10:29:02.314859"
+    },
+    {
+      "english": "Look at the trees, so green.",
+      "korean": "나무들이 정말 초록빛이에요.",
+      "transliteration": "Namudeuri jeongmal chorokbitieyo",
+      "category": "Nature",
+      "generated_at": "2026-12-30T10:29:02.314860"
     }
   ],
-  "last_updated": "2026-12-30T02:34:06.499400"
+  "last_updated": "2026-12-30T10:29:02.314862"
 }
