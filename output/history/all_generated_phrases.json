@@ -34425,7 +34425,28 @@
       "transliteration": "Namudeuri jeongmal chorokbitieyo",
       "category": "Nature",
       "generated_at": "2026-12-30T10:29:02.314860"
+    },
+    {
+      "english": "I need to confirm this card charge.",
+      "korean": "이 카드 결제를 확인하고 싶어요.",
+      "transliteration": "I kadeu gyeolje-reul hwag-inhago sipeoyo.",
+      "category": "Finance",
+      "generated_at": "2026-12-30T17:27:52.762663"
+    },
+    {
+      "english": "Where can I download my statements?",
+      "korean": "어디에서 명세서를 볼 수 있어요?",
+      "transliteration": "Eodi-eseo myeongsesoreul bol su isseoyo?",
+      "category": "Finance",
+      "generated_at": "2026-12-30T17:27:52.762679"
+    },
+    {
+      "english": "My payment bounced, what should I do?",
+      "korean": "결제가 실패했어요, 어떻게 해요?",
+      "transliteration": "Gyeolje-ga silpaehaesseoyo, eotteoke haeyo?",
+      "category": "Finance",
+      "generated_at": "2026-12-30T17:27:52.762680"
     }
   ],
-  "last_updated": "2026-12-30T10:29:02.314862"
+  "last_updated": "2026-12-30T17:27:52.762682"
 }
