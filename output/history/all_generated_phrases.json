@@ -34467,7 +34467,28 @@
       "transliteration": "Je jarireul naejwoseo gomawoyo.",
       "category": "Gratitude",
       "generated_at": "2026-12-31T02:21:45.082522"
+    },
+    {
+      "english": "This raccoon is surprisingly calm today.",
+      "korean": "이 너구리는 오늘 정말 차분하네.",
+      "transliteration": "I neogurieun oneul jeongmal chabunhane",
+      "category": "Animals",
+      "generated_at": "2026-12-31T10:27:34.818169"
+    },
+    {
+      "english": "The fox just stole my snack!",
+      "korean": "여우가 방금 내 간식을 훔쳤어!",
+      "transliteration": "Yeowuga banggeum nae ganisik-eul humchyeosseo",
+      "category": "Animals",
+      "generated_at": "2026-12-31T10:27:34.818185"
+    },
+    {
+      "english": "A rabbit is hiding behind the bench.",
+      "korean": "토끼가 벤치 뒤에 숨어 있어.",
+      "transliteration": "Tokkiga benci dwi-e sum-eo isseo",
+      "category": "Animals",
+      "generated_at": "2026-12-31T10:27:34.818187"
     }
   ],
-  "last_updated": "2026-12-31T02:21:45.082524"
+  "last_updated": "2026-12-31T10:27:34.818190"
 }
