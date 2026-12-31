@@ -34446,7 +34446,28 @@
       "transliteration": "Gyeolje-ga silpaehaesseoyo, eotteoke haeyo?",
       "category": "Finance",
       "generated_at": "2026-12-30T17:27:52.762680"
+    },
+    {
+      "english": "Thank you, I feel truly supported.",
+      "korean": "고마워요, 정말 든든해요.",
+      "transliteration": "Gomawoyo, jeongmal deun deun haeyo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T02:21:45.082500"
+    },
+    {
+      "english": "I’m grateful for your honest help.",
+      "korean": "솔직한 도움에 감사해요.",
+      "transliteration": "Soljikhan dowome gamsa haeyo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T02:21:45.082520"
+    },
+    {
+      "english": "Thanks for making room for me.",
+      "korean": "제 자리를 내줘서 고마워요.",
+      "transliteration": "Je jarireul naejwoseo gomawoyo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-31T02:21:45.082522"
     }
   ],
-  "last_updated": "2026-12-30T17:27:52.762682"
+  "last_updated": "2026-12-31T02:21:45.082524"
 }
