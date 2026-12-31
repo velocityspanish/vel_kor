@@ -34488,7 +34488,28 @@
       "transliteration": "Tokkiga benci dwi-e sum-eo isseo",
       "category": "Animals",
       "generated_at": "2026-12-31T10:27:34.818187"
+    },
+    {
+      "english": "Wait, and the timing will come.",
+      "korean": "기다리면 때가 옵니다.",
+      "transliteration": "Gidarineun tteuga omnida",
+      "category": "Patience",
+      "generated_at": "2026-12-31T17:42:12.606669"
+    },
+    {
+      "english": "Hold on, it will work out.",
+      "korean": "조금만 참으면 잘 풀려요.",
+      "transliteration": "Jogeumman chameumyeon jal pullyeoyo",
+      "category": "Patience",
+      "generated_at": "2026-12-31T17:42:12.606684"
+    },
+    {
+      "english": "Slow down, you’re learning in real time.",
+      "korean": "천천히 해요, 배우는 중이에요.",
+      "transliteration": "Cheoncheonhi haeyo, baeuneun jungieyo",
+      "category": "Patience",
+      "generated_at": "2026-12-31T17:42:12.606685"
     }
   ],
-  "last_updated": "2026-12-31T10:27:34.818190"
+  "last_updated": "2026-12-31T17:42:12.606687"
 }
