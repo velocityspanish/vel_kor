@@ -34551,7 +34551,28 @@
       "transliteration": "Gasa eodiseo chaj-a jul su isseoyo",
       "category": "Music",
       "generated_at": "2027-01-01T10:51:50.982879"
+    },
+    {
+      "english": "I feel happy today, honestly.",
+      "korean": "오늘 정말 기분이 좋아요.",
+      "transliteration": "Oneul jeongmal gibuni joayo",
+      "category": "Joy",
+      "generated_at": "2027-01-01T17:56:02.393853"
+    },
+    {
+      "english": "You made my day, seriously.",
+      "korean": "정말 하루가 밝아졌어요, 덕분에.",
+      "transliteration": "Jeongmal haruga balgajyeosseoyo, deokbune",
+      "category": "Joy",
+      "generated_at": "2027-01-01T17:56:02.393865"
+    },
+    {
+      "english": "I’m glad we talked today.",
+      "korean": "오늘 이야기해서 정말 기뻐요.",
+      "transliteration": "Oneul iyagihaeseo jeongmal gippeoyo",
+      "category": "Joy",
+      "generated_at": "2027-01-01T17:56:02.393867"
     }
   ],
-  "last_updated": "2027-01-01T10:51:50.982880"
+  "last_updated": "2027-01-01T17:56:02.393869"
 }
