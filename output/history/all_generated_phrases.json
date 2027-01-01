@@ -34509,7 +34509,28 @@
       "transliteration": "Cheoncheonhi haeyo, baeuneun jungieyo",
       "category": "Patience",
       "generated_at": "2026-12-31T17:42:12.606685"
+    },
+    {
+      "english": "I think I’m coming down with something,",
+      "korean": "뭔가 감기 걸리는 것 같아요,",
+      "transliteration": "Mwoenga gamgi geolgeoni geot gatayo",
+      "category": "Health",
+      "generated_at": "2027-01-01T02:34:18.198092"
+    },
+    {
+      "english": "My allergies are acting up today,",
+      "korean": "오늘 알레르기가 심해요,",
+      "transliteration": "Oneul alleleujiga simhaeyo",
+      "category": "Health",
+      "generated_at": "2027-01-01T02:34:18.198110"
+    },
+    {
+      "english": "I sneezed a lot, my nose itches,",
+      "korean": "재채기했더니 코가 간질간질해요,",
+      "transliteration": "Jaechaegihaetdeoni koga ganjilganjilhaeyo",
+      "category": "Health",
+      "generated_at": "2027-01-01T02:34:18.198111"
     }
   ],
-  "last_updated": "2026-12-31T17:42:12.606687"
+  "last_updated": "2027-01-01T02:34:18.198113"
 }
