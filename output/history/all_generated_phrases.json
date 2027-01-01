@@ -34530,7 +34530,28 @@
       "transliteration": "Jaechaegihaetdeoni koga ganjilganjilhaeyo",
       "category": "Health",
       "generated_at": "2027-01-01T02:34:18.198111"
+    },
+    {
+      "english": "What’s the title of this track?",
+      "korean": "이 곡 제목이 뭐예요?",
+      "transliteration": "Igo jemin i mwoya?",
+      "category": "Music",
+      "generated_at": "2027-01-01T10:51:50.982859"
+    },
+    {
+      "english": "This song has a great vibe.",
+      "korean": "이 노래 분위기 정말 좋아요.",
+      "transliteration": "I norae bunwigi jeongmal joayo",
+      "category": "Music",
+      "generated_at": "2027-01-01T10:51:50.982877"
+    },
+    {
+      "english": "Can you find the lyrics?",
+      "korean": "가사 어디서 찾아줄 수 있어요?",
+      "transliteration": "Gasa eodiseo chaj-a jul su isseoyo",
+      "category": "Music",
+      "generated_at": "2027-01-01T10:51:50.982879"
     }
   ],
-  "last_updated": "2027-01-01T02:34:18.198113"
+  "last_updated": "2027-01-01T10:51:50.982880"
 }
