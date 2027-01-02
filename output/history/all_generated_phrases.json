@@ -34593,7 +34593,28 @@
       "transliteration": "Jiban-e gippeum-i gadeukkil baralkkeyo.",
       "category": "Holidays",
       "generated_at": "2027-01-02T02:32:52.558646"
+    },
+    {
+      "english": "I feel grateful for your help, today.",
+      "korean": "오늘, 도움 주셔서 정말 감사해요.",
+      "transliteration": "Oneul, dou m jusyeoseo jeongmal gamsahaeyo",
+      "category": "Feelings",
+      "generated_at": "2027-01-02T10:04:29.819955"
+    },
+    {
+      "english": "I’m a little embarrassed, just now.",
+      "korean": "방금 조금 민망했어요.",
+      "transliteration": "Banggeum jogeum minmanghaesseoyo",
+      "category": "Feelings",
+      "generated_at": "2027-01-02T10:04:29.819972"
+    },
+    {
+      "english": "I feel proud of myself right now.",
+      "korean": "지금 제가 자랑스러워요.",
+      "transliteration": "Jigeum jega jarangseureowoyo",
+      "category": "Feelings",
+      "generated_at": "2027-01-02T10:04:29.819974"
     }
   ],
-  "last_updated": "2027-01-02T02:32:52.558648"
+  "last_updated": "2027-01-02T10:04:29.819976"
 }
