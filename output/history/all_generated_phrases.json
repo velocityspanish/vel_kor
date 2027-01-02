@@ -34572,7 +34572,28 @@
       "transliteration": "Oneul iyagihaeseo jeongmal gippeoyo",
       "category": "Joy",
       "generated_at": "2027-01-01T17:56:02.393867"
+    },
+    {
+      "english": "Wishing you warm holidays, enjoy every moment.",
+      "korean": "따뜻한 명절 보내세요, 매 순간 즐겨요.",
+      "transliteration": "Ttatteushan myeongjeol bonaeseyo, mae sungan jeulgeoyo.",
+      "category": "Holidays",
+      "generated_at": "2027-01-02T02:32:52.558628"
+    },
+    {
+      "english": "Have a relaxing holiday, take care.",
+      "korean": "편안한 휴일 보내세요, 건강 챙기세요.",
+      "transliteration": "Pyeonanhan hyuil bonaeseyo, geongang chaenggiseyo.",
+      "category": "Holidays",
+      "generated_at": "2027-01-02T02:32:52.558644"
+    },
+    {
+      "english": "May your home feel full of joy.",
+      "korean": "집안에 기쁨이 가득하길 바랄게요.",
+      "transliteration": "Jiban-e gippeum-i gadeukkil baralkkeyo.",
+      "category": "Holidays",
+      "generated_at": "2027-01-02T02:32:52.558646"
     }
   ],
-  "last_updated": "2027-01-01T17:56:02.393869"
+  "last_updated": "2027-01-02T02:32:52.558648"
 }
